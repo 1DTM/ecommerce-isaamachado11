@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.menu {
+  display: flex;
+  justify-content: center;
+  height: 60px;
+  background: #00aeff;
+  color: #181818;
+  text-align: center;
+}
+
+.titulo {
+  text-align: center;
+  color: #181818;
+  font-family: Montserrat;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+section {
+  background-image: url(IMG/Group\ 19.png);
+  height: 378px;
+  flex-shrink: 0;
+}
+
+.banner{
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+}
+
+.produto{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+h1 {
+  color: #f9f9f9;
+  font-family: Montserrat;
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+p {
+  width: 637px;
+  font-family: "Montserrat";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 160%; /* 38.4px */
+}
+
+h2 {
+  text-align: center;
+  color: #181818;
+  font-family: "Montserrat";
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.frete {
+  width: 700px;
+  color: #474747;
+  text-align: center;
+  font-family: "Montserrat";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.img-card {
+  width: 415px;
+  height: 302px;
+  background: #ebe9ea;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  margin: 40px  ;
+}
+
+img {
+  width: 250px;
+  height: 150px;
+}
+
+footer {
+  background: #00aeff;
+  height: 60px;
+}
+
+.final {
+  text-align: center;
+  color: #181818;
+  font-family: "Montserrat";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+section p {
+  width: 637px;
+  color: #f9f9f9;
+  font-family: "Montserrat";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 160%; /* 38.4px */
+}
